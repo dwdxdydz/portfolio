@@ -15,7 +15,7 @@ export const PERSONAL = {
 export const NAV_ITEMS = [
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
-  { label: "LTV Case Study", href: "#case-study" },
+  { label: "Case Studies", href: "#case-study" },
   { label: "Skills", href: "#skills" },
   { label: "AI & Automation", href: "#ai-automation" },
   { label: "Projects", href: "#projects" },
@@ -79,30 +79,81 @@ export const EXPERIENCES: Experience[] = [
   },
 ];
 
-export interface LTVCaseStudy {
+export type CaseStudyCardKey = "problem" | "whatIDid" | "insight" | "impact";
+
+export interface CaseStudy {
+  /** DOM id of the section, used by the nav anchor. */
+  id: string;
   title: string;
   badge: string;
   summary: string;
+  /** h3 heading shown on each of the four cards. */
+  headings: Record<CaseStudyCardKey, string>;
+  /** Optional replacement for the default card badge label (e.g. "Recommendations"). */
+  labels?: Partial<Record<CaseStudyCardKey, string>>;
   problem: string;
   whatIDid: string;
   insight: string;
   impact: string;
   tools: string[];
+  /** Shown under the cards, e.g. a synthetic-data disclaimer. */
+  note?: string;
+  /** Link to where the work (and any figures) can be checked. */
+  source?: { label: string; href: string };
 }
 
-export const FEATURED_LTV_CASE_STUDY: LTVCaseStudy = {
-  title: "Customer Lifetime Value & Retention Analysis",
-  badge: "Featured Analytics Case Study",
-  summary: "Note: Results are from a synthetic dataset, not a live company.",
-  problem:
-    "On a synthetic SaaS dataset, I found that the Starter tier ($150/mo) had logo churn above 35% and a CAC payback of 16.4 months, while overall NRR looked healthy at 106%.",
-  whatIDid:
-    "Recommendations: approval gates on non-standard discounts, onboarding alerts at day 7 and day 14, and shifting 30% of paid outbound spend to referral channels.",
-  insight:
-    "Nearly half of churn happened in months 1 to 3, and accounts won with discounts above 20% churned 1.8x faster.",
-  impact: "Projected impact: a 20% churn cut saves about $240k ARR.",
-  tools: ["SQL", "Advanced Excel", "Power BI", "Python", "Cohort Modeling", "Segmentation"],
-};
+export const CASE_STUDIES: CaseStudy[] = [
+  {
+    id: "case-study",
+    title: "Customer Lifetime Value (LTV) & Retention Analysis",
+    badge: "Featured Analytics Case Study",
+    summary:
+      "An end-to-end analytical study across customer segments, business units, and marketing channels that diagnosed retention patterns and reshaped field sales operations.",
+    headings: {
+      problem: "Lack of Systematic LTV & Retention Tracking",
+      whatIDid: "Cohort Analysis Across Channels, Regions and Campaigns",
+      insight: "Retention Drives LTV More Than Acquisition Volume",
+      impact: "Reshaping Field BD & Account Prioritization",
+    },
+    problem:
+      "Customer Lifetime Value (LTV) was not being tracked systematically across customer touchpoints. Without a unified view of customer value and retention decay, business leadership lacked visibility into which acquisition channels delivered sustainable value versus high early drop-off.",
+    whatIDid:
+      "Aggregated and modeled multi-source transactional, CRM, and campaign data using SQL, Advanced Excel, and Power BI. Sliced customer cohorts across Business Units, geographic regions, tier-wise cities, marketing acquisition campaigns, and product categories to map out cumulative revenue trajectories and churn inflection points.",
+    insight:
+      "Identified critical disparities in customer value across different channels and regions. Revealed that long-term customer retention — rather than purely top-of-funnel acquisition volume — was the primary determinant of overall customer lifetime value.",
+    impact:
+      "The analysis provided executive visibility into customer profitability and directly contributed to a new sales setup that restructured how Field Business Development teams prioritize high-value customer accounts and manage post-sales relationship touchpoints.",
+    tools: ["SQL", "Advanced Excel", "Power BI", "Python", "Cohort Modeling", "Segmentation"],
+  },
+  {
+    id: "case-study-saas-churn",
+    title: "SaaS Churn & Unit Economics (Synthetic Data)",
+    badge: "Portfolio Project · Synthetic Data",
+    summary:
+      "A separate personal project built on a generated B2B SaaS dataset, not a live company. It shows how healthy blended revenue retention can hide a churn problem in the entry-level tier.",
+    headings: {
+      problem: "Starter-Tier Churn Hidden Behind Healthy NRR",
+      whatIDid: "Unit Economics Model and Churn Diagnosis Engine",
+      insight: "Discounting and Early-Life Churn Drive the Leak",
+      impact: "Discount Gates, Onboarding Alerts and a Referral Shift",
+    },
+    labels: { impact: "04 · Recommendations" },
+    problem:
+      "In the generated dataset, blended net revenue retention (NRR) stays well above 100%, but the Starter tier ($150/mo) loses more than 35% of its accounts and its own NRR falls below 100%. Strong expansion in the Growth and Enterprise tiers hides the leak.",
+    whatIDid:
+      "Built a Python model for CAC, LTV, payback, NRR and GRR by pricing tier, cohort retention matrices, and a diagnosis engine that tests discounts, NPS and support volume against churn. Delivered as a Streamlit dashboard with automated tests.",
+    insight:
+      "Accounts won with deep discounts (above 20%) churn more often than full-price accounts, and a substantial share of churn happens in the first 90 days after signup.",
+    impact:
+      "Approval gates on non-standard discounts, onboarding alerts at day 7 and day 14, and testing a shift of some paid outbound spend toward referral channels.",
+    tools: ["Python", "Pandas", "Streamlit", "Plotly", "Cohort Analysis", "Pytest"],
+    note: "Results come from a synthetic dataset (generate_saas_dataset, seed 42), not a live company. Only figures reproducible from the project code are stated here.",
+    source: {
+      label: "View the code on GitHub",
+      href: "https://github.com/dwdxdydz/saas-churn-unit-economics",
+    },
+  },
+];
 
 export interface AIAutomationItem {
   title: string;
