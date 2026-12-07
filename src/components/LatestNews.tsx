@@ -75,9 +75,9 @@ const NEWS: NewsItem[] = [
     title: "Bosnia votes in election with EU membership in focus",
     summary: "Voters in Bosnia and Herzegovina are choosing representatives in an election closely watched for its implications for the country's European Union path.",
     category: "World",
-    source: "Reuters",
+    source: "Reuters via The Star",
     date: "Oct 4, 2026",
-    url: "https://www.reuters.com/video/watch/idRW736404102026RP1/",
+    url: "https://www.thestar.com.my/news/world/2026/10/04/bosnia-votes-sunday-in-election-that-could-affect-eu-bid",
   },
   {
     title: "Heavy rain and flooding hit Spain's Catalonia",

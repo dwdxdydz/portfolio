@@ -1,0 +1,8 @@
+# Ajit Pal Singh
+
+Title: Data Analyst | Business Analyst | IIT Bombay Graduate
+Tagline: Turning business data into actionable insights through SQL, Excel, Power BI, Python, and automation.
+
+Website: https://portfolio-ajit-iitb.vercel.app/
+GitHub: https://github.com/dwdxdydz
+LinkedIn: https://www.linkedin.com/in/ajitpalsinghiitb

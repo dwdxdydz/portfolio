@@ -41,10 +41,11 @@ export const EXPERIENCES: Experience[] = [
     period: "December 2025 – Present",
     bullets: [
       "Analyze sales performance, lead conversion funnels, and revenue metrics across multiple business verticals to uncover growth trends and operational bottlenecks.",
-      "Design, build, and maintain automated MIS dashboards and reports using Advanced Excel, SQL, Zoho Analytics, and Power BI for real-time executive and operational monitoring.",
+      "Built automated MIS dashboards and reports in Excel, SQL and Power BI. Previously, updating the sheets and related tables took about 2 hours for every review cycle. Now the tables are always ready, and no manual updating is needed when a review is due.",
       "Perform granular conversion rate and lead source attribution analysis to optimize marketing campaign spend and enhance sales team productivity.",
       "Conduct in-depth Customer Lifetime Value (LTV) and cohort retention analysis across Business Units, regions, and campaigns to inform strategic customer acquisition and retention priorities.",
       "Collaborate cross-functionally with Sales, HR, Finance, and Tech teams, delivering data-backed recommendations that improve business processes and daily workflows.",
+      "Automated recurring reporting so the tables are always ready for reviews, cutting about 2 hours of manual updating per review cycle.",
     ],
     tech: [
       "SQL",
@@ -91,18 +92,16 @@ export interface LTVCaseStudy {
 }
 
 export const FEATURED_LTV_CASE_STUDY: LTVCaseStudy = {
-  title: "Customer Lifetime Value (LTV) & Retention Analysis",
+  title: "Customer Lifetime Value & Retention Analysis",
   badge: "Featured Analytics Case Study",
-  summary:
-    "An end-to-end analytical study across customer segments, business units, and marketing channels that diagnosed retention patterns and reshaped field sales operations.",
+  summary: "Note: Results are from a synthetic dataset, not a live company.",
   problem:
-    "Customer Lifetime Value (LTV) was not being tracked systematically across customer touchpoints. Without a unified view of customer value and retention decay, business leadership lacked visibility into which acquisition channels delivered sustainable value versus high early drop-off.",
+    "On a synthetic SaaS dataset, I found that the Starter tier ($150/mo) had logo churn above 35% and a CAC payback of 16.4 months, while overall NRR looked healthy at 106%.",
   whatIDid:
-    "Aggregated and modeled multi-source transactional, CRM, and campaign data using SQL, Advanced Excel, and Power BI. Sliced customer cohorts across Business Units, geographic regions, tier-wise cities, marketing acquisition campaigns, and product categories to map out cumulative revenue trajectories and churn inflection points.",
+    "Recommendations: approval gates on non-standard discounts, onboarding alerts at day 7 and day 14, and shifting 30% of paid outbound spend to referral channels.",
   insight:
-    "Identified critical disparities in customer value across different channels and regions. Revealed that long-term customer retention — rather than purely top-of-funnel acquisition volume — was the primary determinant of overall customer lifetime value.",
-  impact:
-    "The analysis provided executive visibility into customer profitability and directly contributed to a new sales setup that restructured how Field Business Development teams prioritize high-value customer accounts and manage post-sales relationship touchpoints.",
+    "Nearly half of churn happened in months 1 to 3, and accounts won with discounts above 20% churned 1.8x faster.",
+  impact: "Projected impact: a 20% churn cut saves about $240k ARR.",
   tools: ["SQL", "Advanced Excel", "Power BI", "Python", "Cohort Modeling", "Segmentation"],
 };
 
@@ -572,5 +571,4 @@ export const ACHIEVEMENTS: Achievement[] = [
   { value: "98.03 %ile", label: "JEE Mains", detail: "Top 2% Nationwide" },
   { value: "95.3 %ile", label: "JEE Advanced", detail: "Top Engineering Entrance" },
   { value: "300+", label: "DSA Solved", detail: "Algorithmic Problems" },
-  { value: "Excellence", label: "Research Award", detail: "NCAIR" },
 ];

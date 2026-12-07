@@ -14,8 +14,10 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Ajit Pal Singh — Data Analyst | Business Analyst | IIT Bombay Graduate",
+  metadataBase: new URL("https://portfolio-ajit-iitb.vercel.app/"),
+  alternates: { canonical: "/" },
   description:
-    "Portfolio of Ajit Pal Singh — IIT Bombay graduate and Business Analyst in Bangalore. Turning business data into actionable insights through SQL, Advanced Excel, Power BI, Python, and reporting automation.",
+    "Ajit Pal Singh, Business Analyst and Data Analyst (IIT Bombay). Portfolio covering SQL, Python and Power BI dashboards, customer retention analysis, and process automation.",
   keywords: [
     "Ajit Pal Singh",
     "Data Analyst",
@@ -38,8 +40,7 @@ export const metadata: Metadata = {
   creator: "Ajit Pal Singh",
   openGraph: {
     title: "Ajit Pal Singh — Data Analyst | Business Analyst | IIT Bombay Graduate",
-    description:
-      "Turning business data into actionable insights through SQL, Excel, Power BI, Python, and automation.",
+    description: "Business & Data Analyst | SQL · Python · Power BI | IIT Bombay",
     type: "website",
     locale: "en_IN",
     siteName: "Ajit Pal Singh Portfolio",
@@ -47,8 +48,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Ajit Pal Singh — Data Analyst | Business Analyst | IIT Bombay Graduate",
-    description:
-      "Turning business data into actionable insights through SQL, Excel, Power BI, Python, and automation.",
+    description: "Business & Data Analyst | SQL · Python · Power BI | IIT Bombay",
   },
   robots: { index: true, follow: true },
 };
