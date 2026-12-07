@@ -16,6 +16,7 @@ export const NAV_ITEMS = [
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
   { label: "Case Studies", href: "#case-study" },
+  { label: "SaaS Churn", href: "#case-study-saas-churn" },
   { label: "Skills", href: "#skills" },
   { label: "AI & Automation", href: "#ai-automation" },
   { label: "Projects", href: "#projects" },
