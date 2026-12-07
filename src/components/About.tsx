@@ -33,7 +33,7 @@ export default function About() {
               To keep operations agile, I actively leverage <span className="text-zinc-950 dark:text-zinc-50 font-semibold">AI tools and automation</span> (Copilot, ChatGPT, and Python scripts) to streamline repetitive reporting, consolidate multi-workbook Excel spreadsheets, and speed up data wrangling — freeing up time for deeper analytical problem-solving.
             </p>
             <p>
-              With a strong grounding in both analytical tools (SQL, Excel, Power BI, Zoho Analytics) and software engineering foundations (Python, Java, C++, APIs, and DSA), I build practical, reliable solutions that connect business questions with measurable outcomes.
+              With a strong grounding in both analytical tools (SQL, Excel, Power BI, Zoho Analytics) and software engineering foundations (Python, Java, C++, APIs, and DSA), I build practical, reliable solutions that connect business questions with clear, evidence-backed decisions.
             </p>
           </div>
 

@@ -42,10 +42,9 @@ export const EXPERIENCES: Experience[] = [
     bullets: [
       "Analyze sales performance, lead conversion funnels, and revenue metrics across multiple business verticals to uncover growth trends and operational bottlenecks.",
       "Built automated MIS dashboards and reports in Excel, SQL and Power BI. Previously, updating the sheets and related tables took about 2 hours for every review cycle. Now the tables are always ready, and no manual updating is needed when a review is due.",
-      "Perform granular conversion rate and lead source attribution analysis to optimize marketing campaign spend and enhance sales team productivity.",
+      "Perform granular conversion rate and lead source attribution analysis to inform marketing spend decisions.",
       "Conduct in-depth Customer Lifetime Value (LTV) and cohort retention analysis across Business Units, regions, and campaigns to inform strategic customer acquisition and retention priorities.",
-      "Collaborate cross-functionally with Sales, HR, Finance, and Tech teams, delivering data-backed recommendations that improve business processes and daily workflows.",
-      "Automated recurring reporting so the tables are always ready for reviews, cutting about 2 hours of manual updating per review cycle.",
+      "Collaborate cross-functionally, delivering data-backed recommendations to Sales, HR, Finance and Tech teams.",
     ],
     tech: [
       "SQL",
@@ -109,7 +108,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     title: "Customer Lifetime Value (LTV) & Retention Analysis",
     badge: "Featured Analytics Case Study",
     summary:
-      "An end-to-end analytical study across customer segments, business units, and marketing channels that diagnosed retention patterns and reshaped field sales operations.",
+      "An end-to-end analytical study across customer segments, business units, and marketing channels that diagnosed retention patterns and supported a change to field sales operations.",
     headings: {
       problem: "Lack of Systematic LTV & Retention Tracking",
       whatIDid: "Cohort Analysis Across Channels, Regions and Campaigns",
@@ -123,7 +122,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     insight:
       "Identified critical disparities in customer value across different channels and regions. Revealed that long-term customer retention — rather than purely top-of-funnel acquisition volume — was the primary determinant of overall customer lifetime value.",
     impact:
-      "The analysis provided executive visibility into customer profitability and directly contributed to a new sales setup that restructured how Field Business Development teams prioritize high-value customer accounts and manage post-sales relationship touchpoints.",
+      "The analysis provided executive visibility into customer profitability and contributed to a change in how Field BD teams prioritise high-value accounts.",
     tools: ["SQL", "Advanced Excel", "Power BI", "Python", "Cohort Modeling", "Segmentation"],
   },
   {
@@ -260,7 +259,7 @@ export const PROJECTS: Project[] = [
       decisions:
         "Segmented cohorts by both acquisition month and pricing tier. Implemented separate logo vs. net revenue retention matrices to highlight expansion counteracting churn in higher tiers. Applied discount elasticity modeling.",
       results:
-        "Identified that accounts with high upfront discounts experienced higher churn by Month 6, and established that a substantial portion of churn occurred in the first 90 days. Built actionable executive recommendations to optimize payback periods.",
+        "Identified that accounts with discounts above 20% experienced higher churn by Month 6, and established that a substantial portion of churn occurred in the first 90 days. Built actionable executive recommendations to optimize payback periods.",
       learnings:
         "Deepened expertise in SaaS unit economics, LTV:CAC modeling, cohort decay mathematics, and translating analytical outputs into executive decision frameworks.",
       future:
@@ -290,7 +289,7 @@ export const PROJECTS: Project[] = [
       decisions:
         "Used Welch's T-test to account for unequal variances in revenue per visitor distributions. Implemented pre-experiment sample size calculator with adjustable Minimum Detectable Effect (MDE) and alpha levels to prevent premature experiment stopping.",
       results:
-        "Successfully simulated a frictionless 1-click checkout variant proving statistically significant conversion lift and revenue per visitor gains with validated confidence intervals.",
+        "On simulated data, the one-click checkout variant showed a statistically significant conversion lift.",
       learnings:
         "Mastery of hypothesis formulation, Type I / Type II error trade-offs, minimum detectable effect modeling, and conversion rate optimization (CRO) methodologies.",
       future:
@@ -320,7 +319,7 @@ export const PROJECTS: Project[] = [
       decisions:
         "Employed Kimball dimensional modeling with RFM customer segmentation. Embedded strict data assertions (uniqueness, referential integrity, not-null constraints) that execute automatically in CI. Used rolling 14-day Z-scores to filter out day-of-week seasonality.",
       results:
-        "Delivered sub-50ms analytics query latency across aggregations with 100% data quality test coverage and automated incident alerts for abnormal revenue swings.",
+        "Built data-quality assertions and rolling Z-score anomaly alerts for abnormal revenue swings, backed by automated pytest tests.",
       learnings:
         "Star-schema data architecture, surrogate key management, automated schema assertions, and statistical process control for analytical data pipelines.",
       future:
@@ -584,7 +583,7 @@ export const LEADERSHIP_ROLES: LeadershipRole[] = [
     bullets: [
       "Managed budget and operations for institute-wide athletic and sports events.",
       "Organized 10+ events with 1,000+ participants and led a team of 36 student conveners.",
-      "Managed institute Kabaddi/Kho-Kho teams and spearheaded the formation of IIT Bombay's first girls' Kabaddi team.",
+      "Managed institute Kabaddi/Kho-Kho teams and helped form a girls' Kabaddi team.",
       "Launched digital outreach initiatives including a YouTube channel reaching 13K+ views.",
     ],
     metrics: [
