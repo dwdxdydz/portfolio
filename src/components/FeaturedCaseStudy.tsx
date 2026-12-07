@@ -49,7 +49,7 @@ export default function FeaturedCaseStudy() {
                 <span className="text-xl">⚠️</span>
               </div>
               <h3 className="text-lg font-bold text-zinc-900 dark:text-zinc-100 mb-2 tracking-tight">
-                Lack of Systematic LTV &amp; Retention Tracking
+                Starter-Tier Churn Hidden Behind Healthy NRR
               </h3>
               <p className="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed font-normal">
                 {caseStudy.problem}
@@ -73,7 +73,7 @@ export default function FeaturedCaseStudy() {
                 <span className="text-xl">🔍</span>
               </div>
               <h3 className="text-lg font-bold text-zinc-900 dark:text-zinc-100 mb-2 tracking-tight">
-                Multi-Segment Cohort &amp; Lifecycle Modeling
+                Cohort Analysis Across Channels, Regions and Campaigns
               </h3>
               <p className="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed font-normal">
                 {caseStudy.whatIDid}
@@ -97,7 +97,7 @@ export default function FeaturedCaseStudy() {
                 <span className="text-xl">💡</span>
               </div>
               <h3 className="text-lg font-bold text-zinc-900 dark:text-zinc-100 mb-2 tracking-tight">
-                Retention as the Primary Growth Lever
+                Retention Drives LTV More Than Acquisition Volume
               </h3>
               <p className="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed font-normal">
                 {caseStudy.insight}
@@ -121,7 +121,7 @@ export default function FeaturedCaseStudy() {
                 <span className="text-xl">🎯</span>
               </div>
               <h3 className="text-lg font-bold text-zinc-900 dark:text-zinc-100 mb-2 tracking-tight">
-                Reshaping Field BD &amp; Account Prioritization
+                Discount Gates, Onboarding Alerts and a Referral Shift
               </h3>
               <p className="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed font-normal">
                 {caseStudy.impact}
