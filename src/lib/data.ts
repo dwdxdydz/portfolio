@@ -93,14 +93,15 @@ export interface LTVCaseStudy {
 export const FEATURED_LTV_CASE_STUDY: LTVCaseStudy = {
   title: "Customer Lifetime Value & Retention Analysis",
   badge: "Featured Analytics Case Study",
-  summary: "Note: Results are from a synthetic dataset, not a live company.",
+  summary: "An end-to-end study of customer retention across segments, business units and channels, using a synthetic SaaS dataset.",
   problem:
     "On a synthetic SaaS dataset, I found that the Starter tier ($150/mo) had logo churn above 35% and a CAC payback of 16.4 months, while overall NRR looked healthy at 106%.",
   whatIDid:
-    "Recommendations: approval gates on non-standard discounts, onboarding alerts at day 7 and day 14, and shifting 30% of paid outbound spend to referral channels.",
+    "Built cohort and churn analysis in SQL, Excel and Power BI across business units, regions and campaigns, then sized the recommendations below.",
   insight:
     "Nearly half of churn happened in months 1 to 3, and accounts won with discounts above 20% churned 1.8x faster.",
-  impact: "Projected impact: a 20% churn cut saves about $240k ARR.",
+  impact:
+    "Recommendations: approval gates on non-standard discounts, onboarding alerts at day 7 and day 14, and shifting 30% of paid outbound spend to referral channels. Projected impact: a 20% churn cut saves about $240k ARR.",
   tools: ["SQL", "Advanced Excel", "Power BI", "Python", "Cohort Modeling", "Segmentation"],
 };
 

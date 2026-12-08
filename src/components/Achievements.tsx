@@ -25,7 +25,7 @@ export default function Achievements() {
         </motion.div>
 
         {/* 5-Card Concise Metric Grid with Snug, Balanced Padding */}
-        <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3">
+        <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-3">
           {ACHIEVEMENTS.map((a, i) => (
             <motion.div
               key={a.label}
